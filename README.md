@@ -1,5 +1,7 @@
 # O detector de impostores
 
+**Português** | [English](README.en.md)
+
 A página aprende o seu ritmo de digitar e tenta notar quando outra pessoa digita no seu lugar.
 
 **[Abrir a página](https://jhondados.github.io/biometria-comportamental/)**
